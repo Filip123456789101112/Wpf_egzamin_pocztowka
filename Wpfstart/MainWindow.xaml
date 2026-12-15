@@ -1,0 +1,33 @@
+﻿<Window x:Class="Wpfstart.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Wpfstart"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+
+        <GroupBox Header="Rodzaj przesylki" Margin="42,66,559,273">
+            <StackPanel Margin="7,0,0,0">
+                <RadioButton Content="Pocztowka" Margin="0,0,0,3" x:Name="pocztowka" />
+                <RadioButton Content="List" Margin="0,0,0,3" x:Name="list" IsChecked="True"/>
+                <RadioButton Content="Paczka" Margin="0,0,0,3" x:Name="paczka"/>
+            </StackPanel>
+        </GroupBox>
+        <Button Content="Sprawdz cene" HorizontalAlignment="Left" Margin="42,166,0,0" VerticalAlignment="Top" Width="199" Click="sprawdz_cene_Click" x:Name="sprawdz_cene"/>
+        <Image HorizontalAlignment="Left" Height="63" Margin="42,239,0,0" VerticalAlignment="Top" Width="100" Source="/list.png" x:Name="zdjecie"/>
+        <Label Content="Cena 1.5zl" HorizontalAlignment="Left" Margin="203,239,0,0" VerticalAlignment="Top" x:Name="cena"/>
+        <Button Content="Zatwierdz" HorizontalAlignment="Left" Margin="92,407,0,0" VerticalAlignment="Top" Width="658" x:Name="zatwierdz" Click="zatwierdz_Click"/>
+        <GroupBox Header="Dane Adresowe" RenderTransformOrigin="0.524,0.476" Margin="359,69,97,132">
+            <StackPanel>
+                <Label>Ulica z numerem</Label>
+                <TextBox Margin="10,0,0,0" TextWrapping="Wrap"  Width="300" HorizontalAlignment="Left"/>
+                <Label> Kod pocztowy</Label>
+                <TextBox  Width="123"  HorizontalAlignment="Left" Margin="10,0,0,0" x:Name="kod"/>
+                <Label>Miasto</Label>
+                <TextBox Width="299" HorizontalAlignment="Left" Margin="10,0,0,0"></TextBox>
+            </StackPanel>
+        </GroupBox>
+    </Grid>
+</Window>
